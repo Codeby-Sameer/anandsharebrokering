@@ -13,7 +13,7 @@ import ScrollToTop from './components/ScrollToTop'
 const App = () => {
   return (
     <div className="flex min-h-screen flex-col bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900">
-      {/* <Header />
+      <Header />
       <ScrollToTop/>
       <main className="flex-1 pb-10">
         <Routes>
@@ -25,8 +25,8 @@ const App = () => {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
-      <Footer /> */}
-      NOT FOUND
+      <Footer />
+      {/* NOT FOUND */}
     </div>
   )
 }
